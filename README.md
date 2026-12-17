@@ -31,3 +31,9 @@ You can also ask questions and interact in the [`community-guest`](https://brave
 Help us translate Brave to your language by submitting translations at https://explore.transifex.com/brave/brave_en/.
 
 Follow [@brave](https://x.com/brave) on X for important news and announcements.
+
+## Repository references
+
+- [CHANGELOG_DESKTOP.md](CHANGELOG_DESKTOP.md)
+- [CHANGELOG_ANDROID.md](CHANGELOG_ANDROID.md)
+- [CHANGELOG_iOS.md](CHANGELOG_iOS.md)
